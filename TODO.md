@@ -215,3 +215,4 @@ up to date at the end of every milestone.
 - **Not checked here (PIPELINE step 1, main session)**: duplicates in the
   store, the core and the forum were checked when the batch was reserved
   (post #241).
+- 2026-12-08 — Logo: permitted; header logo of https://www.leviton.com (/content/dam/leviton/lvt-logo.svg, saved as is); https://www.leviton.com/company/footer/terms-of-use only has a general content clause, no clause forbidding logos; holder read in the footer: Leviton Manufacturing Co., Inc.

@@ -113,3 +113,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The ported logic comes from MIT projects, credited
 with their notices in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) (also
 shipped in the Docker image).
+
+Leviton and its logo are trademarks of Leviton Manufacturing Co., Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Leviton Manufacturing Co., Inc.

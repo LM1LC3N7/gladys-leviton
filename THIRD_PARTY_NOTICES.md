@@ -99,3 +99,5 @@ SOFTWARE.
   (tbaur, Apache-2.0): read to cross-check the endpoints, the model list, the
   token lifetime (`ttl`, one hour assumed without it), the 30 s polling, the
   bounded answers and the redirects never followed.
+
+Leviton and its logo are trademarks of Leviton Manufacturing Co., Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Leviton Manufacturing Co., Inc.

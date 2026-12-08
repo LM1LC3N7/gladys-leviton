@@ -160,3 +160,5 @@ pause, et un arrêt sur identifiants refusés lié à une empreinte salée de
 l'e-mail et du mot de passe. Ni l'e-mail, ni le mot de passe, ni les codes.
 L'adresse MAC, le numéro de série et l'adresse IP locale des appareils ne
 sont pas transmis à Gladys. Rien n'est envoyé ailleurs qu'à My Leviton.
+
+Leviton et son logo sont des marques de Leviton Manufacturing Co., Inc. Cette intégration est non officielle, sans lien avec Leviton Manufacturing Co., Inc. ni approuvée par Leviton Manufacturing Co., Inc.

@@ -147,3 +147,5 @@ to a salted fingerprint of the e-mail and password. Neither the e-mail, the
 password nor the codes. The MAC address, serial number and local IP address
 of the devices are not sent to Gladys. Nothing is sent anywhere but to My
 Leviton.
+
+Leviton and its logo are trademarks of Leviton Manufacturing Co., Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by Leviton Manufacturing Co., Inc.
